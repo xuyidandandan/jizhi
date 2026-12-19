@@ -1,7 +1,4 @@
 Logo=https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%s.png
-Decoder=1
-Analyzeduration=1000
-Aspect=1
 常熟高清,#genre#
 常熟综合,http://172.31.203.136:8006/jscn/ChangShuXinWenHD.m3u8$Name=江苏有线
 常熟民生经济,http://172.31.203.136:8006/jscn/ChangShuMinSheng.m3u8$Name=江苏有线
