@@ -95,6 +95,11 @@ CETV-4,http://172.31.203.136:8006/jscn/CETV-4.m3u8$Name=江苏有线$Tvg=CETV4
 浙江卫视,http://172.31.203.136:8006/jscn/ZheJiangTV-4K.m3u8$Name=江苏有线4K
 山东卫视,http://172.31.203.136:8006/jscn/ShanDongTV-4K.m3u8$Name=江苏有线4K
 四川卫视,http://172.31.203.136:8006/jscn/SiChuanTV-4K.m3u8$Name=江苏有线4K
+天津卫视,http://172.31.203.136:8006/jscn/TianJinTV-4K.m3u8$Name=江苏有线4K
+辽宁卫视,http://172.31.203.136:8006/jscn/LiaoNingTV-4K.m3u8$Name=江苏有线4K
+江西卫视,http://172.31.203.136:8006/jscn/JiangXiTV-4K.m3u8$Name=江苏有线4K
+重庆卫视,http://172.31.203.136:8006/jscn/ChongQingTV-4K.m3u8$Name=江苏有线4K
+贵州卫视,http://172.31.203.136:8006/jscn/GuiZhouTV-4K.m3u8$Name=江苏有线4K
 江苏卫视,http://172.31.203.136:8006/jscn/JiangSuTVHD.m3u8$Name=江苏有线
 东方卫视,http://172.31.203.136:8006/jscn/DongFangTVHD.m3u8$Name=江苏有线
 湖南卫视,http://172.31.203.136:8006/jscn/HuNanTVHD.m3u8$Name=江苏有线
