@@ -177,6 +177,16 @@ http://172.31.203.136:8006/jscn/ZheJiangTV-4K.m3u8$江苏有线4K
 http://172.31.203.136:8006/jscn/ShanDongTV-4K.m3u8$江苏有线4K
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",四川卫视
 http://172.31.203.136:8006/jscn/SiChuanTV-4K.m3u8$江苏有线4K
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",天津卫视
+http://172.31.203.136:8006/jscn/TianJinTV-4K.m3u8$江苏有线4K
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",辽宁卫视
+http://172.31.203.136:8006/jscn/LiaoNingTV-4K.m3u8$江苏有线4K
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",江西卫视
+http://172.31.203.136:8006/jscn/JiangXiTV-4K.m3u8$江苏有线4K
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",重庆卫视
+http://172.31.203.136:8006/jscn/ChongQingTV-4K.m3u8$江苏有线4K
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",贵州卫视
+http://172.31.203.136:8006/jscn/GuiZhouTV-4K.m3u8$江苏有线4K
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",江苏卫视
 http://172.31.203.136:8006/jscn/JiangSuTVHD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视高清",东方卫视
