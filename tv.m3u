@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="http://vip.erw.cc/all.xml?k=zSpUAJQU7S17NSaC&all.xml"
+#EXTM3U x-tvg-url="https://huaqiuqiu.iepose.cn/index.php?ch={name}&date={date}"
 #EXTINF:-1 tvg-name="常熟综合" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E5%B8%B8%E7%86%9F%E7%BB%BC%E5%90%88.png" group-title="常熟高清",常熟综合
 http://172.31.203.136:8006/jscn/ChangShuXinWenHD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="常熟民生经济" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E5%B8%B8%E7%86%9F%E6%B0%91%E7%94%9F%E7%BB%8F%E6%B5%8E.png" group-title="常熟高清",常熟民生经济
