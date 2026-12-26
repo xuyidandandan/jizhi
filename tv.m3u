@@ -20,33 +20,33 @@ http://172.31.203.136:8006/jscn/SuZhouDianYingHD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="苏州-5" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/%E8%8B%8F%E5%B7%9E-5.png" group-title="苏州高清",苏州-5
 http://172.31.203.136:8006/jscn/SuZhouShengHuoHD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV1.png" group-title="央视高清",CCTV-1
-http://172.31.203.136:8006/jscn/CCTV-1HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv1.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV2.png" group-title="央视高清",CCTV-2
-http://172.31.203.136:8006/jscn/CCTV-2HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv2.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV3.png" group-title="央视高清",CCTV-3
-http://172.31.203.136:8006/jscn/CCTV-3HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv3.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-4" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV4.png" group-title="央视高清",CCTV-4
-http://172.31.203.136:8006/jscn/CCTV-4HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv4.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-5" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV5.png" group-title="央视高清",CCTV-5
-http://172.31.203.136:8006/jscn/CCTV-5HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv5.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV5+.png" group-title="央视高清",CCTV-5+
 http://172.31.203.136:8006/jscn/CCTV-5PLUSHD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV6.png" group-title="央视高清",CCTV-6
-http://172.31.203.136:8006/jscn/CCTV-6HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv6.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-7" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV7.png" group-title="央视高清",CCTV-7
-http://172.31.203.136:8006/jscn/CCTV-7HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv7.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV8.png" group-title="央视高清",CCTV-8
-http://172.31.203.136:8006/jscn/CCTV-8HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv8.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV9.png" group-title="央视高清",CCTV-9
 http://172.31.203.136:8006/jscn/CCTV-9HD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV10.png" group-title="央视高清",CCTV-10
 http://172.31.203.136:8006/jscn/CCTV-10HD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV11.png" group-title="央视高清",CCTV-11
-http://172.31.203.136:8006/jscn/CCTV-11HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv11.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV12.png" group-title="央视高清",CCTV-12
 http://172.31.203.136:8006/jscn/CCTV-12HD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-13" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV13.png" group-title="央视高清",CCTV-13
-http://172.31.203.136:8006/jscn/CCTV-13HD.m3u8$江苏有线
+http://172.31.203.136:8006/jscn/hd1cctv13.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV14.png" group-title="央视高清",CCTV-14
 http://172.31.203.136:8006/jscn/CCTV-14HD.m3u8$江苏有线
 #EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://raw.githubusercontent.com/xuyidandandan/jizhi/refs/heads/main/logo/CCTV15.png" group-title="央视高清",CCTV-15
